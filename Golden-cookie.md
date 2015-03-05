@@ -2,7 +2,7 @@ The **golden cookie** is an craftable and eatable item. In the future it will be
 
 ## Crafting
 
-One cookie block:
+One golden cookie:
 
 ```
 ┌───┬───┬───┐
