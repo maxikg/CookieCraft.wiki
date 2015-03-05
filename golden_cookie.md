@@ -8,9 +8,10 @@ One cookie block:
 ┌───┬───┬───┐
 │ c │ c │ c │
 ├───┼───┼───┤
-│ c │ c │ c │
+│ c │ g │ c │
 ├───┼───┼───┤
 │ c │ c │ c │
 └───┴───┴───┘
 c = cookie (vanilla Minecraft)
+g = gold ingot (vanilla Minecraft)
 ```
