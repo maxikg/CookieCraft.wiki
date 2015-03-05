@@ -1,0 +1,1 @@
+The **cookie ore** is a naturally spawned ore which can be found in the overworld from layer 0 to 60. It requires a stone, iron or diamond pickaxe to break and will drop between 2 and 6 cookies and some experience points.
