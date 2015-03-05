@@ -2,6 +2,8 @@ The **cookie block** is an block made of 3 x 3 cookies. You can break it using a
 
 ## Crafting
 
+One cookie block:
+
 ```
 ┌───┬───┬───┐
 │ c │ c │ c │
